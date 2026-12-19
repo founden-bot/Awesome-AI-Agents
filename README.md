@@ -5176,6 +5176,17 @@ Productivity, Research, Ecommerce
   
 </details>
 
+## [SpaceJobs.Now Aerospace Jobs Agent](https://spacejobs.now/data)
+Public A2A (Agent2Agent) and read-only Streamable HTTP MCP agent for US aerospace, propulsion, defense, and space industry job search, live employer-posted 2027 salaries, TS/SCI security clearance pay benchmarks, and 15-metro COLA offer comparisons across 18,000+ open roles at 189 space employers. Free, zero auth.
+
+### Links
+- [Website & Q1 2027 Hubs](https://spacejobs.now/aerospace-hiring-2027)
+- [A2A Agent Card](https://spacejobs.now/.well-known/agent-card.json)
+- [MCP Server Card](https://spacejobs.now/.well-known/mcp/server-card.json)
+- [Public MCP Endpoint](https://spacejobs.now/api/mcp)
+
+---
+
 ## [Spell](https://spell.so/)
 AutoGPT agents with plugins
 <details>
